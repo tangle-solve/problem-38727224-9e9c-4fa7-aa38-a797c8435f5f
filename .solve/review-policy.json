@@ -1,0 +1,16 @@
+{
+  "schema": "solve-pr-review-policy.v1",
+  "repository": "tangle-solve/problem-38727224-9e9c-4fa7-aa38-a797c8435f5f",
+  "policyPath": ".solve/review-policy.json",
+  "baseRef": "main",
+  "allowedPathPrefixes": ["submissions/"],
+  "limits": {
+    "maxFiles": 8,
+    "maxFileBytes": 131072,
+    "maxTotalBytes": 262144
+  },
+  "evaluator": {
+    "path": ".solve/evaluator.mjs",
+    "sha256": "f92132d03a9927f48db14afc179d2a4bc8b730087590d6009429f47c371b9462"
+  }
+}

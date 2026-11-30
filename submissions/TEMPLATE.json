@@ -1,0 +1,13 @@
+{
+  "schema": "median-benchmark-submission.v1",
+  "title": "TEMPLATE — replace with your title",
+  "summary": "TEMPLATE — replace with your measured verdict in plain language, tied to the numbers below.",
+  "runtime": { "language": "node", "version": "vX.Y.Z" },
+  "routines": ["sort-index", "quickselect", "quickselect-median3"],
+  "measurements": [
+    { "size": 1, "shape": "sorted", "routine": "sort-index", "comparisons": 0, "timeMs": 0.0001 },
+    { "size": 1, "shape": "sorted", "routine": "quickselect", "comparisons": 0, "timeMs": 0.0001 },
+    { "size": 1, "shape": "sorted", "routine": "quickselect-median3", "comparisons": 0, "timeMs": 0.0001 }
+  ],
+  "verdict": { "crossoverSizes": [], "statement": "TEMPLATE — state where selection beats sorting, or that it never does." }
+}
